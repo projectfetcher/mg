@@ -1,7 +1,7 @@
 name: Scraper
 on:
   schedule:
-    - cron: '37 13 * * *'
+    - cron: '17 7,19 * * *'
   workflow_dispatch:
 jobs:
   scrape:
